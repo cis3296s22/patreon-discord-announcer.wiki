@@ -4,7 +4,7 @@
 3) Go to the "Advanced" section and tick on "Developer Mode".
 
 ### Setup Discord Bot
-1) Navigate to the [Discord developer Portal](https://discord.com/developers/applications) and click "New Application"
+1) Navigate to the [Discord developer Portal](https://discord.com/developers/applications) and click **New Application**
 2) Create a name then navigate to the **Bot** tab then click **Add Bot**
 3) Press **Reset Token** and then **Copy** your bot's token
 
